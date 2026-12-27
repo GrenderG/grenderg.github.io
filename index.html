@@ -154,34 +154,11 @@
     display: block;
   }
   footer.quote {
-    position: relative;
     margin-top: 76px;
     font-size: 9.5px;
     color: #424242;
     letter-spacing: 0.03em;
     cursor: default;
-  }
-  footer.quote .yr {
-    position: absolute;
-    left: 100%;
-    top: 0;
-    margin-left: 6px;
-    white-space: nowrap;
-    opacity: 0;
-    color: #5a5a5a;
-    transition: opacity 0.2s ease;
-    pointer-events: none;
-  }
-  footer.quote:hover .yr,
-  footer.quote:focus-visible .yr {
-    opacity: 1;
-  }
-  @media (max-width: 560px) {
-    footer.quote .yr {
-      position: static;
-      display: block;
-      margin: 2px 0 0;
-    }
   }
 </style>
 </head>
@@ -233,7 +210,7 @@
     <pre id="pgp-raw"></pre>
   </section>
 
-  <footer class="quote" tabindex="0">never let your sense of morals prevent you from doing what is right<span class="yr">— 1951</span></footer>
+  <footer class="quote" title="Isaac Asimov, Foundation, 1951">never let your sense of morals prevent you from doing what is right</footer>
 </main>
 
 <script>
